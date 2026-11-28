@@ -1,26 +1,57 @@
-# FullIQ selected reproducibility evidence
+# FullIQ: source, data and reproducibility
 
-This repository supports the study **Differential evolution with full-space and supervised reduced-space surrogates under a limited evaluation budget**.
+Materials for **Differential evolution with full-space and supervised reduced-space
+surrogates under a limited evaluation budget**.
 
-This is a **partial evidence release**, not the complete executable study or full raw trajectory archive. `RELEASE_SCOPE.json` lists the exact files and SHA-256 hashes. Original records are preserved; historical paths and timestamps in provenance records describe their creation and are not execution instructions.
+## Public downloads
 
-Included are benchmark task registers and endpoints, statistical outcomes, optical inputs and endpoint summaries, archived model-selection summaries, and selected verification/analysis scripts. CEC results contain 12,586 complete tasks and 14 retained terminal failures. No failed seeds were replaced. The development comparison, confirmation studies, CEC extension and optical case are separate datasets.
+* [Frozen scientific source and environment records](source_environment_v1.zip):
+  574 files covering the component, public comparison, transformation, selection,
+  kernel, warm-up, optical and CEC studies. See [source instructions](SOURCE_README.md).
+* [Selected evidence](selected_evidence_v1.zip): benchmark endpoints, complete CEC
+  endpoint/failure tables, statistics, optical inputs and supporting checks.
+* [Source integrity manifest](SOURCE_MANIFEST.json) and
+  [third-party dependency hashes and upstream revisions](external_dependencies.json).
 
-## Limits
+| Archive | SHA-256 |
+|---|---|
+| source_environment_v1.zip | e597156470dd574deec04be784892fe8c4b89712a5f8b3078be979692cc5a38d |
+| selected_evidence_v1.zip | 3349b5c69ab858fa16d45933e8f8d65d1f73e19fc72bf7412be0e953dc00bf63 |
 
-The full MATLAB dependency tree, complete raw benchmark and field trajectories, third-party solver binaries, and deployment environment are not yet included. This repository alone cannot reproduce every optimization or electromagnetic solve. Do not interpret selected inputs as a validated complete environment.
+After extracting the source archive, run `python verify_source_release.py`.
+After extracting the evidence archive, run `python verify_selected_release.py`
+and `python CEC_Evidence/verify_endpoints.py`. These commands verify files and
+rederive endpoint statistics; they do not run optimization or physical solves.
 
-The original manuscript-table CSVs describe the earlier pre-CEC table numbering; the current manuscript uses its revised numbering. Definitive study identities are supplied by task registers, protocols and data labels, not filenames alone.
+## Release scope
 
-The repository does not include private teacher manuscripts, account credentials or licensed application installers. Third-party dependencies must be obtained from their original projects under their respective licenses. No new license grant over third-party material is made here. A broader source/data release requires dependency and license review.
+The repository is public. **The full raw-trajectory publication is still in
+progress**, including server-held CEC records and optical fields. Neither the
+source archive nor the selected evidence ZIP should be described as the complete
+raw-data archive. Publication of the remaining assets is tracked separately from
+successful source publication.
 
-## Reproduction scope
+The source package preserves original scientific bytes, task seeds, budgets and
+analysis decisions. It includes historical execution snapshots with their original
+Windows paths, not a newly validated cross-platform launcher. The remaining CEC
+continuation amendments are also being assembled. No new experiments have been
+run for publication. The original controller must not be started against completed
+or failed runs.
 
-`CEC_Evidence/verify_endpoints.py` verifies published endpoint statistics against the supplied endpoint records. It does not rerun objective functions or validate raw trajectories. `Reproducibility/verify_files.py` belongs to the earlier selected-input package and may refer to its original manifest; current integrity checks should use `RELEASE_SCOPE.json`.
+Third-party algorithms, the official CEC evaluator and commercial applications
+remain subject to their original terms. Dependency hashes and pinned upstream
+links are supplied rather than assuming a right to redistribute their complete
+installations. MATLAB/Origin installations, credentials and private teacher
+manuscripts or teacher-only source are excluded. The optical environment records
+include exact observed package versions and BLAS thread settings; obtaining
+licensed software and verifying dependency restoration are separate steps.
 
-The paper reports conditional performance, including nonsignificant selection-rule confirmation and adverse CEC and optical comparisons. Those outcomes are retained rather than filtered from this release.
+The study reports conditional performance. The CEC cohort has 12,586 completed
+tasks and 14 retained terminal failures. Failed seeds are not replaced. The
+selection confirmation, adverse CEC comparisons and the optical NoAFull advantage
+are preserved. Development, confirmation and pilot cohorts must not be pooled.
 
-
-Download [selected evidence v1](selected_evidence_v1.zip); after extracting, run `python verify_selected_release.py` and `python CEC_Evidence/verify_endpoints.py`.
-
-Archive SHA-256: `3349b5c69ab858fa16d45933e8f8d65d1f73e19fc72bf7412be0e953dc00bf63`.
+`RELEASE_SCOPE.json` describes the earlier selected-evidence archive only;
+`SOURCE_MANIFEST.json` describes the newer source/environment archive. Historic
+manuscript-table CSV filenames use their original numbering, not necessarily the
+latest manuscript numbering.

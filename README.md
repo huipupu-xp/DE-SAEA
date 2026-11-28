@@ -33,8 +33,8 @@ successful source publication.
 
 The source package preserves original scientific bytes, task seeds, budgets and
 analysis decisions. It includes historical execution snapshots with their original
-Windows paths, not a newly validated cross-platform launcher. The remaining CEC
-continuation amendments are also being assembled. No new experiments have been
+Windows paths, not a newly validated cross-platform launcher. The CEC continuation V2 amendments and dependency-restoration helpers are
+available in [reproduction_support_v1.zip](reproduction_support_v1.zip). No new experiments have been
 run for publication. The original controller must not be started against completed
 or failed runs.
 
@@ -55,3 +55,17 @@ are preserved. Development, confirmation and pilot cohorts must not be pooled.
 `SOURCE_MANIFEST.json` describes the newer source/environment archive. Historic
 manuscript-table CSV filenames use their original numbering, not necessarily the
 latest manuscript numbering.
+
+## Dependency restoration update
+
+[Reproduction support](reproduction_support_v1.zip) includes the preserved CEC
+continuation sources, exact provenance, and restoration of two historical
+framework `addpath` guards. Its SHA-256 is
+`77aec8b8504c31743fc8d6a4e1ae22a37a3f733d42793f060c46879107b0abf5`.
+All 290 dependency target files (204 distinct hashes) were restored and checked
+against their recorded bytes in a separate staging directory. This is a static
+file-restoration check, not a rerun of MATLAB optimizers or optical solves.
+
+The 22 MB frozen-input supplement and the large raw cohorts are still being
+uploaded to Releases. Only assets actually present on the public release page
+are available; no claim of full raw availability is made during transfer.

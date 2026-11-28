@@ -79,3 +79,17 @@ are still in transfer. Archive-level GitHub SHA-256 digests are matched to local
 packaging receipts; the original members were also read back and hashed after
 packaging. Anonymous range-download checks establish public access without
 claiming that multi-gigabyte files were fully downloaded again.
+
+## Verified raw-data batch
+
+As of 29 November 2026, all 16 parts for Component1600, Public1920,
+Selection640 and Transformation640 are public (15,422,419,076 compressed bytes).
+See [PUBLICATION_STATUS.json](PUBLICATION_STATUS.json) for their checksums and
+direct download links. The optical, kernel-confirmation, warm-up and CEC raw
+cohorts are not yet public in full. Selected endpoint evidence for those studies
+is already in the repository, but it is not a substitute for raw trajectories.
+
+Use [verify_extract_raw_archives.py](verify_extract_raw_archives.py) with the
+release's `RAW_RELEASE_MANIFEST.json` to verify or safely extract the 16-part
+batch. The helper checks all member hashes and rejects differing existing files;
+it does not run a solver. Obtain separate manifests for later server batches.

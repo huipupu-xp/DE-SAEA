@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "updated_utc": "2026-11-28T23:57:23.488Z",
+  "release_url": "https://github.com/huipupu-xp/DE-SAEA/releases/tag/raw-v1-20261129",
+  "complete_raw_publication": false,
+  "completed_local_batch": {
+    "parts": 16,
+    "bytes": 15422419076,
+    "cohorts": [
+      "Component1600",
+      "Public1920",
+      "Selection640",
+      "Transformation640"
+    ]
+  },
+  "pending_server_cohorts": [
+    "Optical18",
+    "Kernel640",
+    "Warmup480",
+    "CEC12600",
+    "CECContinuation"
+  ],
+  "verification": {
+    "source_packaging": "SHA-256 of original member bytes and full archive readback",
+    "release": "GitHub archive SHA-256 and size matched to packaging receipts",
+    "anonymous_access": "Full download and CRC for assets up to 30 MB; exact local prefix with HTTP range for larger assets",
+    "fresh_optimizer_or_physics_execution": false
+  },
+  "assets": [
+    {
+      "name": "Component1600.part001.zip",
+      "bytes": 1457077353,
+      "sha256": "23d3049eb099ab50637f78284f474534e93588a85da378233225e4ef458d4fdf",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part001.zip"
+    },
+    {
+      "name": "Component1600.part002.zip",
+      "bytes": 1456909287,
+      "sha256": "9b1fd7e8a354bf417751274a2876b8d838b480f0fa5095bcf657e6de2ea9cb81",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part002.zip"
+    },
+    {
+      "name": "Component1600.part003.zip",
+      "bytes": 1457672646,
+      "sha256": "faa138f5bd6ed496f5a053ee8ecb02f004a34fcad19fc708c21fee4c1dc8f397",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part003.zip"
+    },
+    {
+      "name": "Component1600.part004.zip",
+      "bytes": 1454966756,
+      "sha256": "fd977779fb4ec065815958bc0df3ccef96d76cf417a9959cd355dc5cac0358da",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part004.zip"
+    },
+    {
+      "name": "Component1600.part005.zip",
+      "bytes": 1454541477,
+      "sha256": "1ad703915626d2010e8d833f2c6f07d4ab837abdbb1a9af211da68b79f025712",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part005.zip"
+    },
+    {
+      "name": "Component1600.part006.zip",
+      "bytes": 278671515,
+      "sha256": "23e3c1da9b55d8706ec48188223639effec95dae3da34f62fc9a6e0ab78c4108",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Component1600.part006.zip"
+    },
+    {
+      "name": "Public1920.part001.zip",
+      "bytes": 1454137013,
+      "sha256": "1bedca3efe4f2454be94068a91b46755ac14a9c0bb0adf7037994e23d0ebeb1f",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Public1920.part001.zip"
+    },
+    {
+      "name": "Public1920.part002.zip",
+      "bytes": 1459572659,
+      "sha256": "741cc46bf9a0a7ecd3f9487f6211e18f351b9f0515417258eed2e4b88ff45775",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Public1920.part002.zip"
+    },
+    {
+      "name": "Public1920.part003.zip",
+      "bytes": 511688035,
+      "sha256": "e5682018590fc193032c0453ea31f9e0fa943e066f657de3ed41127e19b8f2c6",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Public1920.part003.zip"
+    },
+    {
+      "name": "Selection640.part001.zip",
+      "bytes": 1452055951,
+      "sha256": "94991641cc312cd9ba9789484f313dabfcaa58ad2215b356f95366e73a8dd6e2",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Selection640.part001.zip"
+    },
+    {
+      "name": "Selection640.part002.zip",
+      "bytes": 1454572468,
+      "sha256": "82f8c1d804d3dbced2bf2c43e7ad70764594bf6123feaa61080f9a79903087ae",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Selection640.part002.zip"
+    },
+    {
+      "name": "Selection640.part003.zip",
+      "bytes": 329348780,
+      "sha256": "e95d73c3860d909a55c3ce15ec3e0b54aec357c1466e83d12ba5f06f871eaed8",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Selection640.part003.zip"
+    },
+    {
+      "name": "Transformation640.part001.zip",
+      "bytes": 1152847544,
+      "sha256": "d9f2bb80327e3b06ce57210df04ee5dc3daa51cb3415d35ae75fbcf42a076c4d",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Transformation640.part001.zip"
+    },
+    {
+      "name": "Transformation640.part002.zip",
+      "bytes": 12429009,
+      "sha256": "55d59b29f4bdc2d3e576678241ca3e2bed2bb401432b1732680cf67ee0f65551",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Transformation640.part002.zip"
+    },
+    {
+      "name": "Transformation640.part003.zip",
+      "bytes": 12439479,
+      "sha256": "266662003cdd9073c29d7ab036dcd9d4179bca36ccab9c115b095c0551bab051",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Transformation640.part003.zip"
+    },
+    {
+      "name": "Transformation640.part004.zip",
+      "bytes": 23489104,
+      "sha256": "fa88ec63f34144a7c2d55ca0a14066e1fd174e2bf335d4ff48a338dcce7daf24",
+      "download_url": "https://github.com/huipupu-xp/DE-SAEA/releases/download/raw-v1-20261129/Transformation640.part004.zip"
+    }
+  ],
+  "environment_limit": "Frozen source and environment records are public; commercial installations are not redistributed and a fresh portable optimizer execution has not been validated.",
+  "new_solves": 0
+}

@@ -66,6 +66,16 @@ All 290 dependency target files (204 distinct hashes) were restored and checked
 against their recorded bytes in a separate staging directory. This is a static
 file-restoration check, not a rerun of MATLAB optimizers or optical solves.
 
-The 22 MB frozen-input supplement and the large raw cohorts are still being
-uploaded to Releases. Only assets actually present on the public release page
-are available; no claim of full raw availability is made during transfer.
+The [frozen-input supplement and raw-data release](https://github.com/huipupu-xp/DE-SAEA/releases/tag/raw-v1-20261129) are public. The supplement includes fixed initialization and transformation inputs and has SHA-256
+`94c6dd6f68aa829fe6306f5b142a38d3679b553f35a66bceaf65fb01f6ecc124`.
+Its full anonymous download hash and ZIP CRC were verified. Each attached raw
+archive is an independent ZIP; extract the data members into a common directory.
+Keep each part's `PART_MANIFEST.json` under a distinct name instead of overwriting
+another part's manifest.
+
+**Large-cohort publication remains incomplete.** Only assets actually attached
+to that release are available. External manifests can list planned parts that
+are still in transfer. Archive-level GitHub SHA-256 digests are matched to local
+packaging receipts; the original members were also read back and hashed after
+packaging. Anonymous range-download checks establish public access without
+claiming that multi-gigabyte files were fully downloaded again.

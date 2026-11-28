@@ -21,4 +21,6 @@ The repository does not include private teacher manuscripts, account credentials
 The paper reports conditional performance, including nonsignificant selection-rule confirmation and adverse CEC and optical comparisons. Those outcomes are retained rather than filtered from this release.
 
 
-Download [selected evidence v1](selected_evidence_v1.zip); verify its contents against RELEASE_SCOPE.json after extracting.
+Download [selected evidence v1](selected_evidence_v1.zip); after extracting, run `python verify_selected_release.py` and `python CEC_Evidence/verify_endpoints.py`.
+
+Archive SHA-256: `3349b5c69ab858fa16d45933e8f8d65d1f73e19fc72bf7412be0e953dc00bf63`.
